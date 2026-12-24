@@ -29,3 +29,4 @@ Palo Alto · Sophos · AWS · Jamf Pro · Microsoft Intune · Google MDM · Entr
 LinkedIn: https://www.linkedin.com/in/shashank-dhanalakoti-9778341b3/
 
 Based in Bengaluru, India · Open to Remote (India) and Hyderabad roles — Network Security / Enterprise Security / Endpoint Management
+- Portfolio: https://shashankvarmadhanalakoti.github.io/
